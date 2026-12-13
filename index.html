@@ -1,1 +1,941 @@
-<h1>Willem Bakelants — Binnenkort online</h1>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =====================================================================
+         SEO & METADATA (Geoptimaliseerd voor zoekmachines & sociale media)
+    ====================================================================== -->
+    <title>Willem Bakelants — Freelance Journalist (Zelfstandige) &amp; Factchecker</title>
+    <meta name="description" content="Officiële portfoliowebsite van Willem Bakelants, Belgische freelance journalist (zelfstandige), factchecker (dpa) en sociale media-journalist (MO*) met focus op buitenlandse verhalen, verificatie en columns. Master Journalistiek (cum laude), bachelor sociale geografie en leraar in opleiding.">
+    <meta name="keywords" content="Willem Bakelants, freelance journalist, freelance journalist zelfstandige, freelance journalist België, buitenlandjournalist, buitenlandse verhalen, factchecker, sociale media journalist, MO* magazine, Radio 1, Veto, De Morgen, dpa factchecking, Leuven, Brussel, leraar in opleiding">
+    <meta name="author" content="Willem Bakelants">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://willembakelants.com/">
+
+    <!-- Open Graph (LinkedIn, Facebook, WhatsApp previews) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Willem Bakelants">
+    <meta property="og:title" content="Willem Bakelants — Freelance Journalist (Zelfstandige) &amp; Factchecker">
+    <meta property="og:description" content="Belgische freelance journalist (zelfstandige) met focus op buitenlandse verhalen, factchecking, columns en sociale media-explainers. Bekijk publicaties, projecten en cv.">
+    <meta property="og:url" content="https://willembakelants.com/">
+    <meta property="og:image" content="https://willembakelants.com/senegal2024.jpg">
+    <meta property="profile:first_name" content="Willem">
+    <meta property="profile:last_name" content="Bakelants">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Willem Bakelants — Freelance Journalist (Zelfstandige)">
+    <meta name="twitter:description" content="Belgische freelance journalist (zelfstandige), factchecker en sociale media-journalist gericht op internationale verhalen en geopolitiek.">
+
+    <!-- =====================================================================
+         BEVEILIGING (CSP, Referrer Policy & XSS-bescherming)
+    ====================================================================== -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:;">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+    <!-- Gestructureerde data (JSON-LD Schema.org voor Google Knowledge Graph) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Willem Bakelants",
+      "url": "https://willembakelants.com/",
+      "jobTitle": "Freelance Journalist (Zelfstandige) & Factchecker",
+      "description": "Belgische freelance journalist (zelfstandige), factchecker en sociale media-journalist met een master in de Journalistiek (cum laude) en bachelor in de sociale geografie, gespecialiseerd in buitenlandse verhalen en verificatie.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "KU Leuven"
+      },
+      "knowsAbout": [
+        "Freelance Journalistiek",
+        "Buitenlandverslaggeving",
+        "Factchecking",
+        "OSINT & Beeldverificatie",
+        "Sociale media-explainers",
+        "Columns & Opinie",
+        "Geografie & Geopolitiek"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Leuven",
+        "addressRegion": "Vlaams-Brabant",
+        "addressCountry": "BE"
+      },
+      "sameAs": [
+        "https://www.instagram.com/willem_baeckelandts/",
+        "https://www.linkedin.com/in/willem-bakelants-978020387",
+        "https://www.mo.be/auteur/willem-bakelants",
+        "https://www.veto.be/tag/willem%20bakelants"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Newsreader & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        serif: ['Newsreader', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        paper: '#FAFAF9',
+                        ink: '#111827',
+                        muted: '#4B5563',
+                        borderline: '#E5E7EB',
+                        accent: '#B45309',
+                        accentHover: '#92400E',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAFAF9;
+            color: #111827;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+        /* Pagina-overgang */
+        .page-view {
+            display: none;
+            animation: fadeIn 0.22s ease-out;
+        }
+        .page-view.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-tab.active {
+            color: #111827;
+            font-weight: 600;
+        }
+        .nav-tab.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -2px;
+            height: 2px;
+            background-color: #B45309;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-100 selection:text-amber-950 flex flex-col min-h-screen">
+
+    <!-- =====================================================================
+         TOP NAVIGATIEBALK (Schakelt tussen afzonderlijke compacte pagina's)
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-borderline">
+        <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Titel: Willem Bakelants + label zelfstandige -->
+            <div class="flex items-baseline gap-3">
+                <a href="#over-mij" data-route="over-mij" class="route-link font-serif text-2xl sm:text-[1.65rem] font-medium tracking-tight text-ink hover:text-accent transition-colors">
+                    Willem Bakelants
+                </a>
+                <span class="hidden sm:inline-block text-xs font-semibold text-accent bg-amber-100/80 px-2.5 py-0.5 rounded-full">
+                    Freelance journalist (zelfstandige)
+                </span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <nav aria-label="Hoofdnavigatie" class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+                <a href="#over-mij" data-route="over-mij" class="route-link nav-tab relative py-1 hover:text-ink transition-colors">
+                    Over mij
+                </a>
+                <a href="#publicaties" data-route="publicaties" class="route-link nav-tab relative py-1 hover:text-ink transition-colors">
+                    Publicaties
+                </a>
+                <a href="#nu-bezig" data-route="nu-bezig" class="route-link nav-tab relative py-1 hover:text-ink transition-colors">
+                    Nu aan het werk
+                </a>
+                <a href="#contact" data-route="contact" class="route-link nav-tab relative py-1 hover:text-ink transition-colors">
+                    Contact
+                </a>
+            </nav>
+
+            <!-- Mobiele Menu Knop -->
+            <button id="mobile-menu-btn" type="button" aria-label="Menu openen" aria-expanded="false" class="md:hidden p-2 rounded-lg text-ink hover:bg-gray-200/60 transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobiel Dropdown Menu -->
+        <nav id="mobile-menu" aria-label="Mobiele navigatie" class="hidden md:hidden border-t border-borderline bg-paper px-6 py-4 space-y-3">
+            <a href="#over-mij" data-route="over-mij" class="route-link mobile-link block py-1.5 text-base font-medium text-ink hover:text-accent">Over mij</a>
+            <a href="#publicaties" data-route="publicaties" class="route-link mobile-link block py-1.5 text-base font-medium text-ink hover:text-accent">Publicaties</a>
+            <a href="#nu-bezig" data-route="nu-bezig" class="route-link mobile-link block py-1.5 text-base font-medium text-ink hover:text-accent">Nu aan het werk</a>
+            <a href="#contact" data-route="contact" class="route-link mobile-link block py-1.5 text-base font-medium text-ink hover:text-accent">Contact</a>
+        </nav>
+    </header>
+
+    <!-- =====================================================================
+         HOOFDINHOUD (4 afzonderlijke, compacte pagina's)
+    ====================================================================== -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-6 py-12 sm:py-16">
+
+        <!-- =================================================================
+             PAGINA 1: OVER MIJ (Hoofdpagina)
+        ================================================================== -->
+        <section id="page-over-mij" class="page-view active" aria-labelledby="heading-over-mij">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+
+                <!-- Introductietekst -->
+                <div class="md:col-span-8 space-y-5">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-accent">
+                        Freelance Journalist (Zelfstandige) &bull; Factchecker &bull; Buitenland &bull; Sociale media
+                    </p>
+
+                    <h1 id="heading-over-mij" class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-medium leading-[1.15] tracking-tight text-ink">
+                        Heldere verhalen over de wereld, van Leuven en Brussel tot ver daarbuiten.
+                    </h1>
+
+                    <!-- Introductietekst -->
+                    <div class="space-y-5 text-base sm:text-[1.05rem] text-muted leading-relaxed">
+                        <p>
+                            Als <strong class="font-medium text-ink">freelance journalist</strong> combineert <strong class="font-medium text-ink">Willem Bakelants</strong> redactiewerk met een opleiding tot leraar. Aan de KU Leuven behaalde hij een bachelor sociale geografie en een <strong class="font-medium text-ink">master journalistiek</strong> (<em>cum laude</em>). Eerder deed hij al ervaring op bij onder meer <strong class="font-medium text-ink">MO*</strong>, <strong class="font-medium text-ink">Radio 1</strong> en <strong class="font-medium text-ink">Veto</strong>.
+                        </p>
+                        <div class="flex items-start gap-3.5 pl-4 border-l-2 border-accent">
+                            <span aria-hidden="true" class="font-serif text-2xl leading-none text-accent select-none pt-0.5">&ldquo;</span>
+                            <p class="italic text-muted leading-relaxed">
+                                Ik schrijf artikels en interviews, maak sociale-mediaverhalen en duik graag in complexe maatschappelijke en internationale thema's. Stilzitten is niets voor mij: reizen, lezen, sporten en mensen ontmoeten, lopen als een rode draad door mijn werk.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Actieknoppen incl. CV link -->
+                    <div class="pt-3 flex flex-wrap items-center gap-3">
+                        <a href="#publicaties" data-route="publicaties" class="route-link px-5 py-2.5 rounded-full bg-ink text-paper text-sm font-medium hover:bg-accent transition-colors">
+                            Bekijk publicaties
+                        </a>
+                        <a href="cv-willem-bakelants.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-gray-300 bg-white text-ink text-sm font-medium hover:border-accent hover:text-accent transition-colors">
+                            <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            Download CV (PDF)
+                        </a>
+                        <a href="#contact" data-route="contact" class="route-link px-4 py-2.5 text-sm font-medium text-muted hover:text-accent transition-colors">
+                            Contact &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Portret & Beknopte Achtergrondkaart -->
+                <aside class="md:col-span-4 space-y-4">
+                    <div class="rounded-2xl bg-white border border-borderline p-6 text-center shadow-sm">
+                        <div class="w-28 h-28 rounded-full bg-paper border-2 border-amber-100 mx-auto overflow-hidden flex items-center justify-center font-serif text-2xl text-ink mb-4 shadow-sm">
+                            <img src="senegal2024.jpg" alt="Willem Bakelants in Senegal (2024)" style="object-position: 50% 42%;" class="w-full h-full object-cover scale-125" onerror="this.style.display='none'; document.getElementById('wb-fallback').style.display='inline';">
+                            <span id="wb-fallback" style="display:none;">WB</span>
+                        </div>
+                        <h2 class="font-serif text-lg font-medium text-ink">Willem Bakelants</h2>
+                        <p class="text-xs text-muted mt-0.5">Freelance journalist (zelfstandige)</p>
+                        <p class="text-xs text-emerald-700 font-medium mt-1">Leuven / Brussel &bull; Beschikbaar</p>
+
+                        <dl class="mt-5 pt-5 border-t border-borderline text-left space-y-2.5 text-xs">
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-muted">Statuut</dt>
+                                <dd class="font-medium text-ink text-right">Student-zelfstandig journalist</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-muted">Opleiding</dt>
+                                <dd class="font-medium text-ink text-right">Ma. Journalistiek (cum laude), Ba. Geografie &amp; Leraar in opleiding</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-muted">Focus</dt>
+                                <dd class="font-medium text-ink text-right">Buitenland, Factcheck, Radio, Sociale media</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-muted">Talen</dt>
+                                <dd class="font-medium text-ink text-right">NL, EN, FR</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             PAGINA 2: PUBLICATIES (Eerder verschenen werk + opleidingswerk)
+        ================================================================== -->
+        <section id="page-publicaties" class="page-view" aria-labelledby="heading-publicaties">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-borderline">
+                <div>
+                    <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-1.5">Portfolio</p>
+                    <h1 id="heading-publicaties" class="font-serif text-3xl sm:text-4xl font-medium text-ink">Eerder verschenen werk</h1>
+                </div>
+
+                <!-- Categoriefilter -->
+                <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter publicaties">
+                    <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-medium bg-ink text-paper transition-colors">
+                        Alles
+                    </button>
+                    <button type="button" data-filter="artikel" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-borderline text-muted hover:text-ink transition-colors">
+                        Artikels &amp; interviews
+                    </button>
+                    <button type="button" data-filter="sociale-media" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-borderline text-muted hover:text-ink transition-colors">
+                        Sociale media
+                    </button>
+                    <button type="button" data-filter="column" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-borderline text-muted hover:text-ink transition-colors">
+                        Columns &amp; opinie
+                    </button>
+                    <button type="button" data-filter="opleiding" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-borderline text-muted hover:text-ink transition-colors">
+                        Opleiding
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lijst van publicaties met directe links -->
+            <div class="divide-y divide-borderline border-b border-borderline">
+
+                <!-- #1 Veto: Zuhal Demir (bovenaan) -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Interview &bull; Onderwijs</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-03-23">23 maart 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/onderwijs/zuhal-demir-slechts-28-procent-behaalt-een-bachelor-in-drie-jaar-tijd-daar-moeten-we-iets-aan-doen/366884" target="_blank" rel="noopener noreferrer">
+                                Zuhal Demir: 'Slechts 28 procent behaalt een bachelor in drie jaar tijd. Daar moeten we iets aan doen'
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Eerste interview over hoger onderwijs met Vlaams minister van Onderwijs Zuhal Demir over studievoortgang, het drempeldecreet en de lerarenopleiding.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/onderwijs/zuhal-demir-slechts-28-procent-behaalt-een-bachelor-in-drie-jaar-tijd-daar-moeten-we-iets-aan-doen/366884" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees interview <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #2 Veto: Oskar Seuntjens & Aimen Horch -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Dubbelinterview &bull; Politiek</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-02-18">18 februari 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/sociaal/oskar-seuntjens-en-aimen-horch-onze-generatie-moet-de-structuren-van-het-land-herschrijven/365675" target="_blank" rel="noopener noreferrer">
+                                Oskar Seuntjens en Aimen Horch: 'Onze generatie moet de structuren van het land herschrijven'
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Dubbelinterview met de twee jonge kopstukken van Vooruit en Groen over klimaatbeleid, koopkracht, democratie en hun generatieblik op de politiek.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/sociaal/oskar-seuntjens-en-aimen-horch-onze-generatie-moet-de-structuren-van-het-land-herschrijven/365675" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees interview <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #3 MO* Magazine: Instagram explainer -->
+                <article data-category="sociale-media" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">MO* Magazine</span>
+                            <span>&bull;</span>
+                            <span>Sociale media &amp; video</span>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.instagram.com/p/DgJ_5OqhhBD/" target="_blank" rel="noopener noreferrer">
+                                Instagram explainer
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            De fossiele uitstoot daalt in 2026, uitgelegd in 45 seconden.
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/p/DgJ_5OqhhBD/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Bekijk explainer <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #4 Veto: Ilja Leonard Pfeijffer -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Interview &bull; Cultuur</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-03-03">3 maart 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/cultuur/ilja-leonard-pfeijffer-ik-ben-helemaal-geen-pessimist/365826" target="_blank" rel="noopener noreferrer">
+                                Ilja Leonard Pfeijffer: 'Ik ben helemaal geen pessimist'
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Uitgebreid gesprek met schrijver Ilja Leonard Pfeijffer over zijn essaybundel <em>Absolute Democratie</em>, de staat van Europa, vrije markt en de rol van onafhankelijke journalistiek.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/cultuur/ilja-leonard-pfeijffer-ik-ben-helemaal-geen-pessimist/365826" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees interview <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #5 Veto: Defensie & militair onderzoek -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Onderzoek &bull; Defensie</span>
+                            <span>&bull;</span>
+                            <time datetime="2025-12-18">18 december 2025</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/onderzoek/kan-defensie-onze-universiteit-verleiden-tot-meer-militair-onderzoek/364402" target="_blank" rel="noopener noreferrer">
+                                Kan defensie onze universiteit verleiden tot meer militair onderzoek?
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Onderzoeksartikel naar het Vlaamse defensieplan en de tien miljoen euro aan extra middelen voor militair en dual-use onderzoek aan de universiteiten.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/onderzoek/kan-defensie-onze-universiteit-verleiden-tot-meer-militair-onderzoek/364402" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees onderzoek <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #6 MO* Sociale media-explainer -->
+                <article data-category="sociale-media" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">MO* Magazine</span>
+                            <span>&bull;</span>
+                            <span>Sociale media &amp; video &bull; Buitenland</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-12-10">December 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.mo.be/video/wie-weigert-te-vechten-voor-poetin-vindt-amper-bescherming-in-europa" target="_blank" rel="noopener noreferrer">
+                                Wie weigert te vechten voor Poetin, vindt amper bescherming in Europa
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Visuele sociale media-explainer (i.s.m. Pieter Stockmans) over de juridische en menselijke hindernissen voor Russische dienstweigeraars en deserteurs die asiel zoeken in Europa.
+                        </p>
+                    </div>
+                    <a href="https://www.mo.be/video/wie-weigert-te-vechten-voor-poetin-vindt-amper-bescherming-in-europa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Bekijk explainer <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #7 Veto: Kristien Bonneure (oktober 2026) -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Interview &bull; Cultuur</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-10">Oktober 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/cultuur/jongeren-moeten-het-vaandel-hoog-houden-kristien-bonneure-wint-grote-prijs-martine-tanghe/374261" target="_blank" rel="noopener noreferrer">
+                                'Jongeren moeten het vaandel hoog houden': Kristien Bonneure wint Grote Prijs Martine Tanghe
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Gesprek met VRT-journaliste Kristien Bonneure over verzorgd taalgebruik in de journalistiek, haar bekroning met de Grote Prijs Martine Tanghe en de rol van jonge reporters.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/cultuur/jongeren-moeten-het-vaandel-hoog-houden-kristien-bonneure-wint-grote-prijs-martine-tanghe/374261" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees artikel <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #8 Veto: 24 urenloop (oktober 2026) -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Onderzoek &amp; Factcheck</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-10">Oktober 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/sport/betalen-kringen-lopers-enkele-mythes-over-de-24-urenloop-uitgezocht/373990" target="_blank" rel="noopener noreferrer">
+                                Betalen kringen lopers? Enkele mythes over de 24 urenloop uitgezocht
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Factcheck en achtergrondonderzoek naar hardnekkige geruchten en regels achter de Leuvense 24 urenloop.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/sport/betalen-kringen-lopers-enkele-mythes-over-de-24-urenloop-uitgezocht/373990" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees artikel <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #9 Veto: Situationships vs relationships (oktober 2026) -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Reportage &bull; Lifestyle</span>
+                            <span>&bull;</span>
+                            <time datetime="2026-10">Oktober 2026</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/lifestyle/situationships-vs-relationships-we-durven-geen-moeilijke-vragen-meer-te-stellen/373104" target="_blank" rel="noopener noreferrer">
+                                Situationships vs relationships: 'We durven geen moeilijke vragen meer te stellen'
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Stuk over moderne relatievormen, bindingsangst en veranderende communicatie bij jongeren en studenten.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/lifestyle/situationships-vs-relationships-we-durven-geen-moeilijke-vragen-meer-te-stellen/373104" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees artikel <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #10 Veto: Geduldigheid opiniestuk (november 2025) -->
+                <article data-category="column" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Opinie &amp; Column</span>
+                            <span>&bull;</span>
+                            <time datetime="2025-11-27">November 2025</time>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/opinie/in-onze-versnelde-samenleving-is-geduldigheid-een-verloren-kunst/363250" target="_blank" rel="noopener noreferrer">
+                                In onze versnelde samenleving is geduldigheid een verloren kunst
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Opiniebijdrage over aandacht, snelheid en waarom traagheid en grondigheid onmisbaar blijven. (<a href="https://www.veto.be/tag/willem%20bakelants" target="_blank" rel="noopener noreferrer" class="underline hover:text-accent">Bekijk alle Veto-artikels &nearr;</a>)
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/opinie/in-onze-versnelde-samenleving-is-geduldigheid-een-verloren-kunst/363250" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees opinie <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #11 De Morgen: Opinie / Meningen -->
+                <article data-category="column" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">De Morgen</span>
+                            <span>&bull;</span>
+                            <span>Opinie &bull; Meningen</span>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.demorgen.be/meningen/de-trein-en-de-jeugd-krijgen-veel-kritiek-bedacht-ik-me~bbf77797/" target="_blank" rel="noopener noreferrer">
+                                De trein en de jeugd krijgen veel kritiek, bedacht ik me
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Opiniebijdrage in De Morgen over openbaar vervoer, jongeren en beeldvorming.
+                        </p>
+                    </div>
+                    <a href="https://www.demorgen.be/meningen/de-trein-en-de-jeugd-krijgen-veel-kritiek-bedacht-ik-me~bbf77797/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees opinie <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #12 Opleidingsproject 1: Abrupt Brussel (Artikel) -->
+                <article data-category="opleiding" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Abrupt Brussel</span>
+                            <span>&bull;</span>
+                            <span class="px-2 py-0.5 rounded bg-amber-50 text-accent font-medium border border-amber-200/70">Gemaakt voor de opleiding Journalistiek</span>
+                            <span>&bull;</span>
+                            <span>Artikel</span>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.abruptbrussel.be/post/lees-gemiste-laatste-kans-voor-vlaams-parlement-om-statement-te-maken-over-eurosong" target="_blank" rel="noopener noreferrer">
+                                [LEES] Gemiste laatste kans voor Vlaams Parlement om statement te maken over Eurosong
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Politiek nieuwsartikel gemaakt voor de opleiding Journalistiek (KU Leuven Brussel) over het parlementaire debat rond de Belgische Eurosong-deelname.
+                        </p>
+                    </div>
+                    <a href="https://www.abruptbrussel.be/post/lees-gemiste-laatste-kans-voor-vlaams-parlement-om-statement-te-maken-over-eurosong" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees artikel <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #13 Opleidingsproject 2: Abrupt Brussel (Sociale media) -->
+                <article data-category="opleiding" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Sociale media &middot; Abrupt Brussel</span>
+                            <span>&bull;</span>
+                            <span class="px-2 py-0.5 rounded bg-amber-50 text-accent font-medium border border-amber-200/70">Gemaakt voor de opleiding Journalistiek</span>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.abruptbrussel.be/post/kijk-zijn-brusselse-jongeren-bezig-met-de-politiek" target="_blank" rel="noopener noreferrer">
+                                [KIJK] Zijn Brusselse jongeren bezig met de politiek?
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Sociale media-reportage gemaakt voor de opleiding Journalistiek waarbij Brusselse jongeren aan het woord komen over hun blik op politiek en verkiezingen.
+                        </p>
+                    </div>
+                    <a href="https://www.abruptbrussel.be/post/kijk-zijn-brusselse-jongeren-bezig-met-de-politiek" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Bekijk item <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+
+                <!-- #14 Veto: Kunstfestival Artefact (helemaal onderaan) -->
+                <article data-category="artikel" class="publication-item py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div class="space-y-1 max-w-2xl">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-muted">
+                            <span class="font-semibold text-accent uppercase tracking-wider">Veto</span>
+                            <span>&bull;</span>
+                            <span>Artikel &bull; Cultuur</span>
+                        </div>
+                        <h2 class="font-serif text-xl font-medium text-ink group-hover:text-accent transition-colors">
+                            <a href="https://www.veto.be/cultuur/kunstfestival-artefact-is-een-massage-voor-de-ziel/365924" target="_blank" rel="noopener noreferrer">
+                                Kunstfestival Artefact is een massage voor de ziel
+                            </a>
+                        </h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Cultuurartikel in Veto over het Leuvense kunstfestival Artefact.
+                        </p>
+                    </div>
+                    <a href="https://www.veto.be/cultuur/kunstfestival-artefact-is-een-massage-voor-de-ziel/365924" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink group-hover:text-accent shrink-0">
+                        Lees artikel <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </a>
+                </article>
+            </div>
+
+            <!-- Beknopte CV-balk onderaan publicaties -->
+            <div class="mt-8 p-5 rounded-2xl bg-white border border-borderline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h3 class="text-sm font-semibold text-ink">Volledig overzicht van opleiding en redactie-ervaring</h3>
+                    <p class="text-xs text-muted mt-0.5">Inclusief zelfstandig werk voor dpa, MO*, Radio 1, Veto, De Morgen en KU Leuven.</p>
+                </div>
+                <a href="cv-willem-bakelants.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-ink text-paper text-xs font-medium hover:bg-accent transition-colors shrink-0">
+                    Open CV (PDF) &nearr;
+                </a>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             PAGINA 3: NU AAN HET WERK
+        ================================================================== -->
+        <section id="page-nu-bezig" class="page-view" aria-labelledby="heading-nu-bezig">
+            <div class="pb-6 border-b border-borderline mb-8">
+                <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-1.5">Actueel &bull; Zelfstandig Journalist</p>
+                <h1 id="heading-nu-bezig" class="font-serif text-3xl sm:text-4xl font-medium text-ink">Waar ik nu aan werk</h1>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Kaart 1 -->
+                <div class="p-6 rounded-2xl bg-white border border-borderline flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                            Lopend
+                        </span>
+                        <h2 class="font-serif text-xl font-medium text-ink">Factchecking &amp; Verificatie (dpa)</h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Dagelijks onderzoeken van viraal beeldmateriaal, geopolitieke claims en desinformatie op de Nederlandstalige factcheckredactie van persagentschap dpa.
+                        </p>
+                    </div>
+                    <p class="text-xs font-medium text-muted pt-3 border-t border-borderline">OSINT &bull; Bronnenonderzoek</p>
+                </div>
+
+                <!-- Kaart 2 -->
+                <div class="p-6 rounded-2xl bg-white border border-borderline flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-medium text-amber-900 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">
+                            In ontwikkeling
+                        </span>
+                        <h2 class="font-serif text-xl font-medium text-ink">Buitenlandse reportages &amp; lerarenopleiding</h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Voorbereiden van internationale verhalen op locatie (o.a. grensregio's en geopolitiek), terwijl ik ook bijstudeer om leraar te worden.
+                        </p>
+                    </div>
+                    <p class="text-xs font-medium text-muted pt-3 border-t border-borderline">Europa &amp; Internationaal</p>
+                </div>
+
+                <!-- Kaart 3 -->
+                <div class="p-6 rounded-2xl bg-white border border-borderline flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-medium text-amber-900 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200">
+                            Beschikbaar (Zelfstandige)
+                        </span>
+                        <h2 class="font-serif text-xl font-medium text-ink">Freelance opdrachten &amp; sociale media</h2>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Als zelfstandig journalist beschikbaar voor geschreven artikels, columns, sociale media-explainers (zoals voor MO*) en verificatieopdrachten voor kranten en magazines.
+                        </p>
+                    </div>
+                    <a href="#contact" data-route="contact" class="route-link text-xs font-semibold text-accent hover:underline pt-3 border-t border-borderline">
+                        Neem contact op voor een pitch &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             PAGINA 4: CONTACT
+        ================================================================== -->
+        <section id="page-contact" class="page-view" aria-labelledby="heading-contact">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+
+                <!-- Linkerkolom: Directe gegevens, Instagram, LinkedIn & CV -->
+                <div class="md:col-span-6 space-y-5">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-accent">Contact &bull; Freelance (Zelfstandige)</p>
+                    <h1 id="heading-contact" class="font-serif text-3xl sm:text-4xl font-medium text-ink">
+                        Samenwerken of een verhaal tippen?
+                    </h1>
+                    <p class="text-base text-muted leading-relaxed">
+                        Ik werk als <strong class="font-medium text-ink">freelance journalist op zelfstandige basis</strong>. Voor opdrachten, redactievragen, buitenlandse reportage-ideeën of nieuwstips ben ik rechtstreeks bereikbaar via e-mail, LinkedIn of Instagram.
+                    </p>
+
+                    <div class="space-y-3 pt-2">
+                        <!-- E-mail -->
+                        <div class="p-4 rounded-xl bg-white border border-borderline flex items-center justify-between gap-3">
+                            <div>
+                                <p class="text-xs text-muted">E-mail</p>
+                                <a href="mailto:willembakelants@gmail.com" class="text-sm font-medium text-ink hover:text-accent">
+                                    willembakelants@gmail.com
+                                </a>
+                            </div>
+                            <button id="copy-email-btn" type="button" class="px-3 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 text-xs font-medium text-ink transition-colors">
+                                Kopieer
+                            </button>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/willem-bakelants-978020387" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white border border-borderline flex items-center justify-between gap-3 hover:border-accent transition-colors group">
+                            <div>
+                                <p class="text-xs text-muted">LinkedIn</p>
+                                <p class="text-sm font-medium text-ink group-hover:text-accent">linkedin.com/in/willem-bakelants-978020387</p>
+                            </div>
+                            <span class="text-xs font-medium text-muted group-hover:text-accent shrink-0">Open profiel &nearr;</span>
+                        </a>
+
+                        <!-- Instagram (@willem_baeckelandts) -->
+                        <a href="https://www.instagram.com/willem_baeckelandts/" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white border border-borderline flex items-center justify-between gap-3 hover:border-accent transition-colors group">
+                            <div>
+                                <p class="text-xs text-muted">Instagram</p>
+                                <p class="text-sm font-medium text-ink group-hover:text-accent">@willem_baeckelandts</p>
+                            </div>
+                            <span class="text-xs font-medium text-muted group-hover:text-accent shrink-0">Open profiel &nearr;</span>
+                        </a>
+
+                        <!-- CV -->
+                        <a href="cv-willem-bakelants.pdf" target="_blank" rel="noopener noreferrer" class="p-4 rounded-xl bg-white border border-borderline flex items-center justify-between gap-3 hover:border-accent transition-colors group">
+                            <div>
+                                <p class="text-xs text-muted">Curriculum Vitae</p>
+                                <p class="text-sm font-medium text-ink group-hover:text-accent">CV Willem Bakelants (PDF)</p>
+                            </div>
+                            <span class="text-xs font-medium text-muted group-hover:text-accent shrink-0">Download &nearr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rechterkolom: Veilig mailformulier (geen externe servers/opslag) -->
+                <div class="md:col-span-6">
+                    <form id="contact-form" class="p-6 rounded-2xl bg-white border border-borderline space-y-4">
+                        <h2 class="font-serif text-xl font-medium text-ink">Stuur direct een bericht</h2>
+
+                        <div>
+                            <label for="name" class="block text-xs font-medium text-muted uppercase tracking-wider mb-1.5">Naam</label>
+                            <input type="text" id="name" name="name" required maxlength="100" placeholder="Jouw naam of redactie"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderline text-sm text-ink focus:outline-none focus:border-accent">
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-xs font-medium text-muted uppercase tracking-wider mb-1.5">Onderwerp</label>
+                            <select id="subject" name="subject"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderline text-sm text-ink focus:outline-none focus:border-accent">
+                                <option value="Freelance opdracht">Freelance opdracht</option>
+                                <option value="Buitenlandreportage / Pitch">Buitenlandreportage / Pitch</option>
+                                <option value="Factcheck / Onderzoek">Factcheck / Onderzoek</option>
+                                <option value="Tip / Kennismaking">Tip / Kennismaking</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-medium text-muted uppercase tracking-wider mb-1.5">Bericht</label>
+                            <textarea id="message" name="message" rows="4" required maxlength="2000" placeholder="Schrijf hier je bericht..."
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderline text-sm text-ink focus:outline-none focus:border-accent"></textarea>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3 pt-1">
+                            <span class="text-xs text-muted">Opent je eigen mailprogramma</span>
+                            <button type="submit" class="px-5 py-2.5 rounded-full bg-ink text-paper text-sm font-medium hover:bg-accent transition-colors">
+                                Verstuur &rarr;
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+         FOOTER
+    ====================================================================== -->
+    <footer class="border-t border-borderline py-6 text-xs text-muted">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p>&copy; 2026 Willem Bakelants &mdash; Freelance Journalist (Zelfstandige)</p>
+            <div class="flex items-center gap-5">
+                <a href="https://www.linkedin.com/in/willem-bakelants-978020387" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">LinkedIn</a>
+                <a href="https://www.instagram.com/willem_baeckelandts/" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">Instagram</a>
+                <a href="cv-willem-bakelants.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">CV (PDF)</a>
+                <a href="mailto:willembakelants@gmail.com" class="hover:text-ink transition-colors">E-mail</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Melding bij kopiëren e-mail -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 bg-ink text-paper text-xs font-medium px-4 py-2.5 rounded-xl shadow-lg opacity-0 pointer-events-none transition-opacity duration-200 z-50">
+        E-mailadres gekopieerd
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT (Paginawisseling, Filter, Kopiëren, Veilig Mailformulier)
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const validRoutes = ['over-mij', 'publicaties', 'nu-bezig', 'contact'];
+            const pageViews = document.querySelectorAll('.page-view');
+            const navTabs = document.querySelectorAll('.nav-tab');
+            const routeLinks = document.querySelectorAll('.route-link');
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // 1. Wisselen tussen afzonderlijke pagina's via URL-hash (#over-mij, #publicaties, etc.)
+            function navigateTo(route, updateHash = true) {
+                const targetRoute = validRoutes.includes(route) ? route : 'over-mij';
+
+                pageViews.forEach(section => {
+                    section.classList.toggle('active', section.id === `page-${targetRoute}`);
+                });
+
+                navTabs.forEach(tab => {
+                    tab.classList.toggle('active', tab.getAttribute('data-route') === targetRoute);
+                });
+
+                if (updateHash) {
+                    history.replaceState(null, '', `#${targetRoute}`);
+                }
+
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            }
+
+            // Klik op navigatielinks afvangen
+            routeLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    const route = link.getAttribute('data-route');
+                    if (route) {
+                        e.preventDefault();
+                        navigateTo(route, true);
+                    }
+                });
+            });
+
+            // Reageren op directe URL-hash bij laden of browser-terugknop
+            function syncRouteFromHash() {
+                const hash = window.location.hash.replace('#', '').trim();
+                navigateTo(hash || 'over-mij', false);
+            }
+            window.addEventListener('hashchange', syncRouteFromHash);
+            syncRouteFromHash();
+
+            // 2. Mobiel menu openen/sluiten
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+            });
+
+            // 3. Filteren op de Publicaties-pagina
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const publications = document.querySelectorAll('.publication-item');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-ink', 'text-paper');
+                        b.classList.add('bg-white', 'text-muted', 'border', 'border-borderline');
+                    });
+                    btn.classList.remove('bg-white', 'text-muted', 'border', 'border-borderline');
+                    btn.classList.add('bg-ink', 'text-paper');
+
+                    const filter = btn.getAttribute('data-filter');
+                    publications.forEach(item => {
+                        item.style.display = (filter === 'all' || item.getAttribute('data-category') === filter) ? 'flex' : 'none';
+                    });
+                });
+            });
+
+            // 4. E-mailadres kopiëren
+            const copyBtn = document.getElementById('copy-email-btn');
+            const toast = document.getElementById('toast');
+
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    const tempInput = document.createElement('input');
+                    tempInput.value = 'willembakelants@gmail.com';
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+
+                    toast.classList.remove('opacity-0');
+                    setTimeout(() => toast.classList.add('opacity-0'), 2200);
+                });
+            }
+
+            // 5. Contactformulier veilig openen via mailto
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value.trim();
+                    const subject = document.getElementById('subject').value;
+                    const message = document.getElementById('message').value.trim();
+
+                    const body = `Naam: ${name}
+
+${message}`;
+                    window.location.href = `mailto:willembakelants@gmail.com?subject=${encodeURIComponent(subject + ' — ' + name)}&body=${encodeURIComponent(body)}`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
